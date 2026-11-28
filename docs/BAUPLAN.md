@@ -145,7 +145,7 @@ Erst für M7 und nur bei Bedarf: Apple-Entwicklerkonto, Google-Play-Konto, Freig
 ## Checkliste
 
 - [x] Planung (zwei unabhängige Entwürfe, Endfassung)
-- [ ] M0 Fundament
+- [x] M0 Fundament
 - [ ] M1.1 Arena
 - [ ] M1.2 Figuren und Animation v1
 - [ ] M1.3 Simulation v0

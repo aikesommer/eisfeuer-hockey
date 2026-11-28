@@ -1,0 +1,26 @@
+{
+  "name": "eisfeuer-hockey",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Eisfeuer Hockey: eigenstaendiges 3D-Eishockeyspiel fuer iPhone und Android",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "artifact": "vite build && node tools/artifact/frag.cjs",
+    "typecheck": "tsc --noEmit",
+    "purity": "node tools/check/sim-purity.cjs",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm run purity && npm run test"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.187.0",
+    "typescript": "7.0.2",
+    "vite": "8.4.0",
+    "vite-plugin-singlefile": "2.3.4",
+    "vitest": "5.1.2"
+  }
+}
