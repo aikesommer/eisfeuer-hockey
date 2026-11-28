@@ -146,9 +146,9 @@ Erst für M7 und nur bei Bedarf: Apple-Entwicklerkonto, Google-Play-Konto, Freig
 
 - [x] Planung (zwei unabhängige Entwürfe, Endfassung)
 - [x] M0 Fundament
-- [ ] M1.1 Arena
-- [ ] M1.2 Figuren und Animation v1
-- [ ] M1.3 Simulation v0
+- [x] M1.1 Arena
+- [x] M1.2 Figuren und Animation v1
+- [x] M1.3 Simulation v0
 - [ ] M1.4 Eingabe, HUD, Ton v0, Spielrahmen
 - [ ] M1.5 Zusammenbau und Vorschau 1
 - [ ] M2 Anpfiff
